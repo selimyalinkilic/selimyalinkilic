@@ -309,20 +309,20 @@ function stampOf(date) {
 
 const PROJECTS = [
   {
-    repo: "repo-graveyard",
+    repo: "bonbonui",
     index: "01",
-    title: "repo-graveyard",
-    desc: ["Walk through your abandoned GitHub repos", "in 3D. Each one gets a tombstone."],
+    title: "bonbonUI",
+    desc: ["79 accessible Web Components for HTML, React,", "Vue, Svelte, Angular and Solid."],
     tag: "JUST SHIPPED",
-    accent: C.amber,
+    accent: C.pink,
   },
   {
-    repo: "raf",
+    repo: "repo-graveyard",
     index: "02",
-    title: "raf",
-    desc: ["A read-later shelf in Chrome: save any page,", "grab videos & images, send to Telegram."],
+    title: "repo-graveyard",
+    desc: ["Walk through your abandoned GitHub repos", "in 3D. Each one gets a tombstone."],
     tag: "SHIPPED",
-    accent: C.blue,
+    accent: C.amber,
   },
 ];
 
